@@ -18,27 +18,26 @@
 
 **Key Improvements**
 - **웹워커** 기반 FFmpeg.wasm 처리로 메인 스레드 블로킹 방지 및 UX 개선
-- **청크 단위 분할 및 스트리밍 처리**로 외부 API의 파일 크기 제한 해결
+- **청크 단위 분할 및 스트리밍 처리**로 external API의 파일 크기 limit 해결
 - **적응형 업로드 및 백프레셔 패턴**으로 사용자 네트워크 환경별 최적화
 - **스트리밍 아키텍처** 구현으로 서버 메모리 사용량 **97%** 감소
-- 독립 Connection Pool 구성으로 외부 API 통신 안정성 향상
+- 독립 Connection Pool 구성으로 external API 통신 안정성 향상
 
 #### Site
 
-- 기능 테스트 사이트 
+- 기능 테스트 사이트
 (추후 게시 예정)
-- 해당 기능이 포함된 실서비스 운영 사이트 
-[Quizgen.kr - 인공지능기반 학습 도움 문제 자동 생성 사이트](https://quizgen.kr)
+- 해당 기능이 포함된 실서비스 운영 사이트
+[Quizgen.kr - AI quiz generation platform](https://quizgen.kr)
 
 #### Repository
   - [Frontend](https://github.com/7hokerz/transcribe-frontend)
   - [Backend](https://github.com/7hokerz/transcribe-backend)
 
-
 #### In Progress
-  - Cloud Tasks (태스크 큐) 도입
-  - FFmpeg 트랜스코딩 도입
-  - API 서버와 전사 워커 서버 분리
+  - Introduce Cloud Tasks (Task Queue)
+  - Introduce FFmpeg Transcoding
+  - API server와 전사 워커 server 분리
 
 
 ## 🏆 Contribution
@@ -54,6 +53,7 @@
 
 | Repository | PR | Summary |
 | --- | --- | --- |
+| `firebase/firebase-tools` | [#10490](https://github.com/firebase/firebase-tools/pull/10490) | Supported `generateSignedPostPolicyV4` endpoint in storage emulator |
 | `firebase/firebase-tools` | [#10669](https://github.com/firebase/firebase-tools/pull/10669) | Added the `apphosting:secrets:revokeaccess` command |
 | `genkit-ai/genkit` | [#4209](https://github.com/genkit-ai/genkit/pull/4209) | Preserved legacy image URL handling when `contentType` is missing |
 | `google-gemini/gemini-cli` | [#21123](https://github.com/google-gemini/gemini-cli/pull/21123) | Prevented unhandled `AbortError` crashes during stream loop detection |
