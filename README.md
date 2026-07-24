@@ -74,6 +74,7 @@
 | `genkit-ai/genkit` | [#4786](https://github.com/genkit-ai/genkit/pull/4786) | Added translation adapter and translation flow in test apps |
 | `genkit-ai/genkit` | [#5036](https://github.com/genkit-ai/genkit/pull/5036) | Explicitly allowed `null` types in `promptDir` |
 | `genkit-ai/genkit` | [#5201](https://github.com/genkit-ai/genkit/pull/5201) | Fixed `ValidationResponse` typing and cached AJV validators |
+| `genkit-ai/genkit` | [#5389](https://github.com/genkit-ai/genkit/pull/5389) | Added gpt-5.x supported models |
 
 </details>
 
