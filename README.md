@@ -8,10 +8,10 @@
 ## Ongoing Project
 
 ### 서버에만 모든 작업을 몰아주지 마세요: 스트리밍 아키텍처로 구현한 오디오 추출 & 업로드 최적화 시스템
-**2025.08 - 진행 중** | 개인 & 학교 프로젝트
+2025.08 - 운영 중 | 실서비스 배포 기능
 
 **Tech Stack**
-- Backend: Express.js, TypeScript
+- Backend: NestJS
 - Frontend: Next.js
 - Infrastructure: Google Cloud Run, Firebase App Hosting, Firebase Storage
 - External API: OpenAI STT API
@@ -25,14 +25,8 @@
 
 #### Site
 
-- 기능 테스트 사이트
-(추후 게시 예정)
 - 해당 기능이 포함된 실서비스 운영 사이트
 [Quizgen.kr - AI quiz generation platform](https://quizgen.kr)
-
-#### Repository
-  - [Frontend](https://github.com/7hokerz/transcribe-frontend)
-  - [Backend](https://github.com/7hokerz/transcribe-backend)
 
 #### In Progress
   - Introduce Cloud Tasks (Task Queue)
