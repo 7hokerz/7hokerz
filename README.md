@@ -7,31 +7,26 @@
 
 ## Ongoing Project
 
-### 서버에만 모든 작업을 몰아주지 마세요: 스트리밍 아키텍처로 구현한 오디오 추출 & 업로드 최적화 시스템
-2025.08 - 운영 중 | 실서비스 배포 기능
+### QuizGen — AI 기반 학습 문제 자동 생성 서비스
+
+사용자가 제공한 자료를 바탕으로 AI가 학습 문제를 생성하는 서비스 | 2026.12 기준 누적 가입자 수 **500+**
 
 **Tech Stack**
-- Backend: NestJS
+- Backend: TypeScript, NestJS
 - Frontend: Next.js
-- Infrastructure: Google Cloud Run, Firebase App Hosting, Firebase Storage
-- External API: OpenAI STT API
+- Database: PostgreSQL, Firestore
+- Infrastructure: Google Cloud Run, Cloud Tasks, Cloud Storage, Firebase App Hosting, Cloudflare
+- DevOps: Terraform, Docker, GitHub Actions
 
-**Key Improvements**
-- **웹워커** 기반 FFmpeg.wasm 처리로 메인 스레드 블로킹 방지 및 UX 개선
-- **청크 단위 분할 및 스트리밍 처리**로 external API의 파일 크기 limit 해결
-- **적응형 업로드 및 백프레셔 패턴**으로 사용자 네트워크 환경별 최적화
-- **스트리밍 아키텍처** 구현으로 서버 메모리 사용량 **97%** 감소
-- 독립 Connection Pool 구성으로 external API 통신 안정성 향상
+**주요 구현**
+- **AI 퀴즈 생성**: 퀴즈 생성 프롬프트 설계, LLM 출력의 근거 인용, 형식 검증, 정답 계산 로직 구현
+- **오디오 & 영상 전사**: 브라우저에서 FFmpeg.wasm 기반 오디오 추출 & 분할, Cloud Tasks와 별도 전사 워커에서 FFmpeg, OpenAI STT 처리
+- **결제 & 환불**: KG이니시스 연동, 멱등성 기반 중복 결제 방지, 승인 후 처리 실패 시 비동기 망취소 보상
+- **인프라 & 배포**: Terraform으로 staging/production 환경 관리, GitHub Actions의 WIF 기반 키리스 배포와 최소 권한 IAM 적용
 
 #### Site
 
-- 해당 기능이 포함된 실서비스 운영 사이트
-[Quizgen.kr - AI quiz generation platform](https://quizgen.kr)
-
-#### In Progress
-  - Introduce Cloud Tasks (Task Queue)
-  - Introduce FFmpeg Transcoding
-  - API server와 전사 워커 server 분리
+- [QuizGen.kr - AI quiz generation platform](https://quizgen.kr)
 
 
 ## 🏆 Contribution
